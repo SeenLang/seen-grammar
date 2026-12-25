@@ -1,6 +1,6 @@
 # Seen TextMate Grammar
 
-TextMate / VS Code grammar for the [Seen programming language](https://github.com/codeyousef/seenlang).
+TextMate / VS Code grammar for the [Seen programming language](https://github.com/SeenLang/SeenLang).
 
 ## Scope
 
@@ -10,7 +10,7 @@ TextMate / VS Code grammar for the [Seen programming language](https://github.co
 
 This grammar is used by:
 
-- [VS Code extension](https://github.com/codeyousef/seenlang/tree/main/vscode-seen) for syntax highlighting
+- [VS Code extension](https://github.com/SeenLang/SeenLang/tree/main/vscode-seen) for syntax highlighting
 - [GitHub Linguist](https://github.com/github-linguist/linguist) for language detection (pending adoption threshold)
 
 ## File Extension
